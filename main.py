@@ -5,6 +5,10 @@ def add(a, b):
 def subtract(a, b):
     return a - b
 
+
+def multiply(a, b):
+    return a * b
+
  
 def divide(a, b):
     if b == 0:
@@ -18,5 +22,6 @@ if __name__ == "__main__":
     b = float(input("Second number: "))
 
     print("Addition:", add(a, b))
+    print('Multiplication:', multiply(a,b))
     print("Subtraction:", subtract(a, b))
     print("Division:", divide(a, b))
